@@ -1,3 +1,5 @@
+📌 *This project was developed within a corporate environment, so access to the original spreadsheet is restricted. The source code published here faithfully represents the implemented automations.*
+
 🧾 Project Description
 
 This spreadsheet was developed in Google Sheets, featuring an integrated script that automates the entire monitoring process for data submission deadlines.
@@ -24,3 +26,17 @@ Conditional formatting for visual data control
 🎯 Purpose
 
 This project was designed to simplify routine processes, reduce manual errors, and optimize deadline management. It represents a practical solution that combines automation with visual data control.
+
+## 🔒 Spreadsheet Access
+
+Due to security policies and internal company regulations, the spreadsheet used in this project is hosted on a corporate Google Workspace account, which does not allow external sharing.
+
+For this reason, only the code developed in Google Apps Script has been made available in this repository.
+
+The script presented here demonstrates the complete automation logic, including:
+- Automatic email sending based on defined deadlines;
+- Automatic status updates ("Expired Deadline");
+- Conditional formatting for negative values;
+- Daily data organization and verification.
+
+Although access to the original spreadsheet is not possible, the code and documentation fully illustrate how the system works.
